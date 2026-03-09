@@ -1,0 +1,24 @@
+HTTP (HyperText Transfer Protocol) es un protocolo usado para búsquedas en internet, a lo largo del tiempo ha ido evolucionando para ajustarse a los avances tecnológicos.
+
+La primera versión fue HTTP/1.0
+  Gracias a este protocolo nacido en 1996 se definió cómo los navegadores web piden y reciben datos desde los servidores. 
+  En el ámbito de la ciberseguridad se quedaba algo corto, natural puesto que fue pionero. Por ejemplo, por cada solicitud se abría una nueva conexión TCP, tampoco incluía 
+  soporte nativo para conexiones persistentes ni mecanismos robustos de cifrado. Por lo que era bastante vulnerables a ataques de interceptación o manipulación de datos.
+
+Después vino la versión HTTP/1.1
+  Añadiendo las tan deseadas conexiones persistentes, que ayudaban a mejorar la latencia y rendimiento usando una misma conexión TCP para varias solicitudes.
+  Agregó nuevas cabeceras, control de caché avanzado y aumentó el rendimiento de la CPU solapando la ejecución de varias instrucciones.
+
+A continuación se actualiizó a la versión HTTP/2
+  Se diseñó buscando una mejora en el rendimiento, la eficiencia y seguridad en la comunicación web. 
+¿Cómo?
+  Se ideó una tecnología llamada multiplexación, la cual te permite enviar múltiples solicitudes en una misma conexión TCP, así puedes mejorar la latencia.
+  También es compatible con el cifrado TLS, el cual lo convierte en un protocolo más seguro.
+  Aunque tiene un problema con la multiplexación basada en TCP, y es que ocurre un HOL (head-of-lane- blocking), el cual bloquea la transmisión de datos cuando un paquete se pierde,
+  y bloquea esa transmisión en todo el stream, ocasionando un gran bloqueo.
+
+Por último llegó HTTP/3 con la implementación de QUIC.
+  El avance más significativo es que empieza a usar como protocolo UDP, para evitar el problema de HOL que tenía HTTP/2
+  También agrega que al usar UDP, su sistema para controlar el flujo, la seguridad y eficiencia recaen en el propio navegador,
+  haciendo que, en empresas grandes con mucha cantidad de información, haya un consumo más elevado de CPU en comparación con la versión anterior.
+  La parte positiva es que su nivel de seguridad, eficiencia y velocidad son mejores que las conseguidas con HTTP/2.
